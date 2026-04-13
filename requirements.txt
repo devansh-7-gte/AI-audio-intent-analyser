@@ -1,0 +1,24 @@
+# Core Dependencies
+streamlit==1.31.0
+python-dotenv==1.0.0
+
+# Audio Processing
+sounddevice==0.4.6
+soundfile==0.12.1
+pydub==0.25.1
+librosa==0.10.1
+numpy==1.24.3
+
+# Speech-to-Text
+transformers==4.36.0
+torch==2.1.0
+accelerate==0.25.0
+
+# LLM Integration
+requests==2.31.0
+
+# File Operations
+pathlib2==2.3.7.post1
+
+# UI Components
+streamlit-mic-recorder==0.0.6
